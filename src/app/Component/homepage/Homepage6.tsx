@@ -97,7 +97,7 @@ const TestimonialsSection = () => {
 
               {/* Testimonial Content */}
               <p className="text-[#574e49] text-sm leading-relaxed mb-6 italic">
-                "{testimonial.content}"
+                &ldquo;{testimonial.content}&rdquo;
               </p>
 
               {/* Customer Info with Actual Image */}

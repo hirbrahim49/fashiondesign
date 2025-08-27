@@ -12,7 +12,7 @@ const Homepage4 = () => {
          <div className='flex flex-col justify-center items-center gap-[10px]'>
             <p className='text-center text-[30px] px-[15px] py-[15px] bg-[#dedcd8] rounded-md'><MdOutlineShoppingBag /></p>
             <h1 className='text-center font-serif font-bold text-[20px]'>Exclusive Design</h1>
-            <h2 className='text-center font-sans'>Our collections feature original, limited-run designs that you won't find anywhere else</h2>
+            <h2 className='text-center font-sans'>Our collections feature original, limited-run designs that you wont find anywhere else</h2>
          </div>
          <div className='flex flex-col justify-center items-center gap-[10px]'>
              <p className='text-center text-[30px] px-[15px] py-[15px] bg-[#dedcd8] rounded-md'><LuTrophy /></p>
